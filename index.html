@@ -460,7 +460,7 @@ main{padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px
   function hurtP(d,own){
     if(pdead)return;
     if(own!==0)pfl=.15;prg=0;php-=d;
-    if(php<=0){credit(own);kfeed(own,'p');pdead=true;prank=bots.length+1;rt=4;px=1e7;py=1e7;spec=pickSpec();specEl.hidden=false;specEl.firstChild.textContent=gm==='ffa'?'Öldün, oyunu izliyorsun':'Öldün, takım arkadaşını izliyorsun'}
+    if(php<=0){credit(own);kfeed(own,'p');pdead=true;prank=bots.length+1;rt=4;px=1e7;py=1e7;spec=pickSpec();specEl.hidden=false;specEl.firstChild.textContent=gm==='ffa'?'Öldün, oyunu izliyorsun':'Öldün, takım arkadaşını izliyorsun';if(gm==='ffa')endGame('Yenildin · '+prank+'. sıra')}
   }
   function startDash(b,dx,dy){var m=Math.hypot(dx,dy)||1;b.dn--;b.dtm=.12;b.dvx=dx/m*b.ch.dd/.12;b.dvy=dy/m*b.ch.dd/.12;b.dhit={};b.dcd=1.2}
   document.getElementById('nxt').addEventListener('click',nextSpec);
